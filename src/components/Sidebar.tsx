@@ -96,7 +96,7 @@ export default function Sidebar({ activePage, onNavigate }: SidebarProps) {
           className="h-7 w-auto self-start"
         />
         <span className="text-lg font-bold tracking-tight text-white">
-          Supply Chain 360
+          Supply Chain
         </span>
       </div>
 

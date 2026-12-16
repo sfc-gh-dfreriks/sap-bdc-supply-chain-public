@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Bake public/data/lineage.json for the "BDC Sources & Lineage" page.
 
-The payload is produced by the local Supply Chain 360 server's /api/lineage
+The payload is produced by the local Supply Chain server's /api/lineage
 (row counts from SAP_SUPPLY_CHAIN.ANALYTICS.LINEAGE_COUNTS), so the public
 copy shows exactly what the live app shows.
 
